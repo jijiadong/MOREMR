@@ -1,0 +1,23 @@
+Package: MOREMR
+Type: Package
+Title: Multivariable Mendelian Randomization under an Omnigenic Model
+Version: 0.1.0
+Authors@R: c(
+    person("Yuxin", "Zhao", role = "aut"),
+    person("Xueting", "Zhang", role = "aut"),
+    person("Zhongshang", "Yuan", role = "aut"),
+    person("Jiadong", "Ji", email = "jiadong@sdu.edu.cn", role = c("aut", "cre")))
+Description: Estimates the direct causal effects of multiple exposures on a
+    single outcome from genome-wide association study summary statistics and
+    linkage disequilibrium scores. Uses an LD-score-weighted composite
+    likelihood, an expectation-maximization procedure, bootstrap aggregation,
+    and jackknife-after-bootstrap inference.
+License: GPL (>= 2)
+Encoding: UTF-8
+Imports:
+    parallel,
+    Rcpp,
+    stats
+LinkingTo:
+    Rcpp,
+    RcppArmadillo

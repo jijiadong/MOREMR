@@ -1,0 +1,16 @@
+MORE-MR
+SPDX-License-Identifier: GPL-2.0-or-later
+
+MORE-MR contains code adapted from OMR (Probabilistic Mendelian Randomization
+under the Omnigenic Genetic Architecture). The authors listed in the upstream
+package metadata are Lu Wang, Boran Gao, Yue Fun, and Xiang Zhou. OMR
+declares GPL version 2 or any later version in its DESCRIPTION.
+
+Upstream source: https://github.com/wanglu205/OMR/blob/47bd93f695145e5c86dfb1be04d42d63199363e5/src/OMR.cpp
+Package metadata: https://github.com/wanglu205/OMR/blob/47bd93f695145e5c86dfb1be04d42d63199363e5/DESCRIPTION
+
+The adapted C++ code in src/EMNR_update.cpp includes the LD adjustment and
+parts of the EM conditional moments and marginal likelihood. The supplied
+MORE-MR implementation extends the EM calculations to multiple exposures.
+The package integration and the release attribution notice were recorded
+in December 2026. See COPYING for the full GNU GPL version 2 text.

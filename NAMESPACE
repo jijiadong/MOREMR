@@ -1,0 +1,4 @@
+useDynLib(MOREMR, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+importFrom(stats, complete.cases, coef, lm, median, pnorm, sd)
+export(MORE_MR)
