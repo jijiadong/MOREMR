@@ -43,7 +43,7 @@ install.packages("MOREMR_0.1.0.tar.gz", repos = NULL, type = "source")
 install.packages(".", repos = NULL, type = "source")
 ```
 
-**From GitHub after publication.** The planned installation command is:
+**From GitHub.** The planned installation command is:
 
 ```r
 install.packages("remotes")
