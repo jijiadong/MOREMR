@@ -47,7 +47,7 @@ install.packages(".", repos = NULL, type = "source")
 
 ```r
 install.packages("remotes")
-remotes::install_github("jijiadong/MORE-MR")
+remotes::install_github("jijiadong/MOREMR")
 library(MOREMR)
 ```
 
@@ -152,13 +152,12 @@ The installed package also includes a two-exposure example. Run
 
 ## Citation
 
-Yuxin Zhao, Xueting Zhang, Zhongshang Yuan, and Jiadong Ji.
 *MORE-MR: A Multivariable Mendelian Randomization Method for Robust Causal
 Effect Estimation under an Omnigenic Genetic Effect Framework*. Manuscript.
 
 ## Contact
 
-Jiadong Ji, corresponding author. [jiadong@sdu.edu.cn](mailto:jiadong@sdu.edu.cn)
+Jiadong Ji
 
 ## License
 
